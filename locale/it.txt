@@ -1,0 +1,180 @@
+#: locale=it
+
+## Action
+
+### URL
+LinkBehaviour_597BCBCE_4FDF_EAAC_41D1_DE5353BDE963.source = https://it.wikipedia.org/wiki/Badia_Nuova
+LinkBehaviour_58F0614D_4FD0_D791_41C1_D31E918CDF6C.source = https://it.wikipedia.org/wiki/Badia_Nuova
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA_mobile.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5204.604302380064!2d12.9659417771556!3d37.980044600307124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1319863678f693e1%3A0xf7ad2f3807395581!2sMonastero%20delle%20Benedettine%20S.Francesco%20di%20Paola%20Badia%20Nuova!5e1!3m2!1sit!2sit!4v1779378048734!5m2!1sit!2sit
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5204.604302380064!2d12.9659417771556!3d37.980044600307124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1319863678f693e1%3A0xf7ad2f3807395581!2sMonastero%20delle%20Benedettine%20S.Francesco%20di%20Paola%20Badia%20Nuova!5e1!3m2!1sit!2sit!4v1779378048734!5m2!1sit!2sit
+
+## Hotspot
+
+### Text
+HotspotPanoramaOverlayTextImage_511C3465_4B62_B99D_41C6_8865E42A9122.text = Entra
+HotspotPanoramaOverlayTextImage_5117E279_4B62_BE75_41CA_F1215CFA54FA.text = Entra
+HotspotPanoramaOverlayTextImage_50C48254_4B5D_D9B0_41B9_718CD768D229.text = Entra
+HotspotPanoramaOverlayTextImage_512BF68C_4B62_4693_41B9_2FECA03BB34D.text = Entra
+HotspotPanoramaOverlayTextImage_5123654B_4B62_BB95_41AC_691A21F3018E.text = Esci
+HotspotPanoramaOverlayTextImage_5120B449_4B62_5996_41D1_A4AAF9DB743A.text = Esci
+HotspotPanoramaOverlayTextImage_553DAAE2_4B62_4E4B_41A8_DA65EEECCA3A.text = Esci
+HotspotPanoramaOverlayTextImage_5481E6C5_4B63_C64D_41D2_5610E8777E8F.text = Esci
+HotspotPanoramaOverlayTextImage_5128C55A_4B62_5BAA_41CE_388BF3B4E9ED.text = Vai
+HotspotPanoramaOverlayTextImage_5133AD89_4B62_4AAB_41B0_8ECF915E481B.text = Vai
+HotspotPanoramaOverlayTextImage_51312F0A_4B62_47AE_41B5_16A249F3AB46.text = Vai
+HotspotPanoramaOverlayTextImage_50348E91_4B62_C6BB_41BE_0D1A2D4035A3.text = Vai
+HotspotPanoramaOverlayTextImage_513EAB6E_4B66_4E64_41C7_40D5CAA98E99.text = Vai
+HotspotPanoramaOverlayTextImage_513F9C19_4B66_49AC_41C4_DB28FD601B1C.text = Vai
+HotspotPanoramaOverlayTextImage_511C69DE_4B62_4AA6_41C1_765468FFDC08.text = Vai
+HotspotPanoramaOverlayTextImage_513EFB46_4B66_4FA3_41D1_F89D4C6903A2.text = Vai
+HotspotPanoramaOverlayTextImage_51EDF4C8_4B66_5AA1_41D1_77E92B4080CE.text = Vai
+HotspotPanoramaOverlayTextImage_5122355D_4B65_BBA4_41C0_6BAB3D8FFB5E.text = Vai
+HotspotPanoramaOverlayTextImage_51E6196E_4B66_4A7F_41C6_693463B762C6.text = Vai
+HotspotPanoramaOverlayTextImage_512252B8_4B66_5EE4_41AA_FEB164A4FF47.text = Vai
+HotspotPanoramaOverlayTextImage_5130C4A3_4B66_5AE4_41D1_7379F1BAB4C0.text = Vai
+HotspotPanoramaOverlayTextImage_51327624_4B66_59ED_41B8_AAFA5AAA3B40.text = Vai
+HotspotPanoramaOverlayTextImage_552A3489_4B6D_BACC_41B4_7B2FD3572648.text = Vai
+HotspotPanoramaOverlayTextImage_5135A9A6_4B66_4AE3_41BA_34A108A10530.text = Vai
+HotspotPanoramaOverlayTextImage_55FFC841_4B6D_C9BE_41BC_04AD039714F0.text = Vai
+HotspotPanoramaOverlayTextImage_5599F454_4B6D_FA45_41C0_93B0DC4652A8.text = Vai
+HotspotPanoramaOverlayTextImage_551C94B2_4B62_DAC0_41D2_C7FD2E6E9904.text = Vai
+HotspotPanoramaOverlayTextImage_558ED4AF_4B62_DADF_41B7_BE9C2BAB104F.text = Vai
+HotspotPanoramaOverlayTextImage_542F39F9_4B62_4A42_41C0_F9AC8AD39C81.text = Vai
+HotspotPanoramaOverlayTextImage_51C8BF88_4B66_46A2_41A5_F580F66852B7.text = Vai
+HotspotPanoramaOverlayTextImage_6B780380_4B63_FEC4_41C8_BA264136B2C0.text = Vai
+HotspotPanoramaOverlayTextImage_55853C5C_4B62_4A7C_41BC_D6417C355DDE.text = Vai
+HotspotPanoramaOverlayTextImage_552D1528_4B62_7BC5_419D_4538E81F4D64.text = Vai
+HotspotPanoramaOverlayTextImage_55968082_4B62_BAC5_41B0_DA56C0A19D38.text = Vai
+HotspotPanoramaOverlayTextImage_55B240D5_4B62_DA4E_41BB_FFCCF8701897.text = Vai
+HotspotPanoramaOverlayTextImage_55E81F66_4B6D_C645_41C0_2610103CC78A.text = Vai
+HotspotPanoramaOverlayTextImage_55FB14E9_4B62_5A59_416E_1FF6C7559C7C.text = Vai
+HotspotPanoramaOverlayTextImage_558114CF_4B62_7A59_41A3_2AE5346ABE4F.text = Vai
+HotspotPanoramaOverlayTextImage_55E4F026_4B65_B9D6_41B6_1055C6B9822E.text = Vai
+HotspotPanoramaOverlayTextImage_55BDEE2F_4B66_49D6_41C6_C652C8D61F37.text = Vai
+HotspotPanoramaOverlayTextImage_54771567_4B66_BA55_41B1_B555B170D4C4.text = Vai
+HotspotPanoramaOverlayTextImage_552398B7_4B66_CA34_41BC_B812C2523ED7.text = Vai
+HotspotPanoramaOverlayTextImage_5589C932_4B66_CBCC_41C2_6D21B0CAC8BD.text = Vai
+HotspotPanoramaOverlayTextImage_54549668_4B66_465D_41B7_174DB30C6636.text = Vai
+HotspotPanoramaOverlayTextImage_55214EF8_4B67_C63E_41C8_B2FC5D2C5458.text = Vai
+HotspotPanoramaOverlayTextImage_55F55D86_4B67_CAD2_41A4_7E97C0669294.text = Vai
+
+## Media
+
+### Image
+imlevel_68091043_4B62_BA59_41C6_9BBC5AA561E3.url = media/panorama_40D4438B_4B23_DF1D_41BC_DA207019615F_HS_90pkx9tm_it.png
+imlevel_6808000E_4B62_B9EA_41C9_C933166EAB58.url = media/panorama_40D4438B_4B23_DF1D_41BC_DA207019615F_HS_et20exva_it.png
+imlevel_6807F18C_4B62_BAEF_41D0_CD14FABE276D.url = media/panorama_40D4438B_4B23_DF1D_41BC_DA207019615F_HS_lsfmkuhv_it.png
+imlevel_680421E5_4B62_BA5E_41D1_D300F8EC015F.url = media/panorama_40D44F65_4B23_C70A_41BF_3B0C1F684455_HS_bp0f60xw_it.png
+imlevel_6802B2C8_4B62_BE56_41C1_FE1E293EB87A.url = media/panorama_40D44F65_4B23_C70A_41BF_3B0C1F684455_HS_f6kswpiz_it.png
+imlevel_681F13F1_4B62_BE36_41CA_3C2A872301A3.url = media/panorama_40D48BA2_4B22_4F0F_41D1_40C893E5E709_HS_azkd421m_it.png
+imlevel_68017388_4B62_BED7_41CA_7DCCE3499C52.url = media/panorama_40D48BA2_4B22_4F0F_41D1_40C893E5E709_HS_n4f274yz_it.png
+imlevel_6803A2F9_4B62_BE29_41B1_DEC298AD44E5.url = media/panorama_40D48BA2_4B22_4F0F_41D1_40C893E5E709_HS_o4amzpzm_it.png
+imlevel_68142792_4B62_C6F8_41C0_1FC3F9CEA2F8.url = media/panorama_40D4A026_4B22_5917_41B0_CB0E30370F32_HS_051nsk5m_it.png
+imlevel_6818856F_4B62_BA2A_41CE_745D9519DC97.url = media/panorama_40D4A026_4B22_5917_41B0_CB0E30370F32_HS_e9d8akr0_it.png
+imlevel_681686C1_4B62_C656_418D_FBB3DFC39C37.url = media/panorama_40D4A026_4B22_5917_41B0_CB0E30370F32_HS_z5egh016_it.png
+imlevel_6814F740_4B62_C656_41B7_71FB9AB3837A.url = media/panorama_40D4A026_4B22_5917_41B0_CB0E30370F32_HS_zw7p8oj0_it.png
+imlevel_680E6BCF_4B62_4E6A_41C7_4B48F935473F.url = media/panorama_40D4CB64_4B23_CF0B_41D0_2678E8BBC41C_HS_rq6ma644_it.png
+imlevel_6FF35A59_4B62_4E76_41CD_DB31EC176D42.url = media/panorama_40D4CB64_4B23_CF0B_41D0_2678E8BBC41C_HS_vq9wgpuv_it.png
+imlevel_6FF4C6F4_4B62_463E_41B5_3D6E76545A12.url = media/panorama_40D4CB64_4B23_CF0B_41D0_2678E8BBC41C_HS_wmxry5mu_it.png
+imlevel_6818B663_4B62_465B_41CD_11E4C9A8E32B.url = media/panorama_466DC2F5_4B23_BEF5_41D1_3E8F3FD1616C_HS_hdxwazr9_it.png
+imlevel_680D6D77_4B62_4A3A_41B8_2D054C3427F0.url = media/panorama_472817E2_4B23_C70F_41C9_3A6A20F7BA2B_HS_a96bd935_it.png
+imlevel_680E8D1F_4B62_4BEA_41CB_7369D066C2B2.url = media/panorama_472817E2_4B23_C70F_41C9_3A6A20F7BA2B_HS_moo040dh_it.png
+imlevel_680A8ECA_4B62_466A_41CF_2E01BFE659C3.url = media/panorama_472817E2_4B23_C70F_41C9_3A6A20F7BA2B_HS_r5uf4pjm_it.png
+imlevel_6FE87A6F_4B62_4E2B_41C1_ADE406D992E3.url = media/panorama_4729EFCE_4B23_C717_41CE_1D28DA0D726C_HS_3qhaluen_it.png
+imlevel_6FE2DDA6_4B62_4ADA_41C5_0223BB679099.url = media/panorama_4729EFCE_4B23_C717_41CE_1D28DA0D726C_HS_6o9yill8_it.png
+imlevel_6FF763A6_4B62_5EDA_41C3_FFF7AAF9F592.url = media/panorama_4729EFCE_4B23_C717_41CE_1D28DA0D726C_HS_9hp9ajf1_it.png
+imlevel_6FFBE06C_4B62_5A2F_41C7_5F22643F1914.url = media/panorama_4729EFCE_4B23_C717_41CE_1D28DA0D726C_HS_cxmqer1q_it.png
+imlevel_681DF4EA_4B62_BA2A_418F_E309704CA46D.url = media/panorama_472B23CA_4B22_7F1F_41C7_5B7251561D39_HS_1nbggk4d_it.png
+imlevel_681DB441_4B62_BA59_41C4_D2C3CA55BE05.url = media/panorama_472B23CA_4B22_7F1F_41C7_5B7251561D39_HS_fw4o02df_it.png
+imlevel_681B3527_4B62_BBDA_41BD_04653FBA5FEA.url = media/panorama_472B23CA_4B22_7F1F_41C7_5B7251561D39_HS_tbng2hsv_it.png
+imlevel_682AFC32_4B62_CA3B_41A7_A3C5D31B6A4E.url = media/panorama_472B5C75_4B22_49F5_41AD_4231A6696C51_HS_3yfg5y9y_it.png
+imlevel_68289CA2_4B62_CADB_41B0_D2D25E14D806.url = media/panorama_472B5C75_4B22_49F5_41AD_4231A6696C51_HS_5i83ejl7_it.png
+imlevel_681238DD_4B62_CA6E_41CC_FE9B3A8940DE.url = media/panorama_472B5C75_4B22_49F5_41AD_4231A6696C51_HS_8g654yjl_it.png
+imlevel_682C2AD8_4B62_CE77_41C9_8AAE84AF312A.url = media/panorama_472B5C75_4B22_49F5_41AD_4231A6696C51_HS_cm0426ji_it.png
+imlevel_68116A1B_4B62_C9E9_41D2_100C2275A01B.url = media/panorama_472B5C75_4B22_49F5_41AD_4231A6696C51_HS_gdfpwg9r_it.png
+imlevel_681009CA_4B62_CA6B_418C_20E19741C7CF.url = media/panorama_472B5C75_4B22_49F5_41AD_4231A6696C51_HS_j4jps4v1_it.png
+imlevel_68283D11_4B62_CBF6_41C4_297E942C6EC9.url = media/panorama_472B884F_4B22_C915_41C1_4BBC39FC6788_HS_2qsagvol_it.png
+imlevel_68277DE8_4B62_CA56_41A6_7EAB79D1721A.url = media/panorama_472B884F_4B22_C915_41C1_4BBC39FC6788_HS_ezni58wc_it.png
+imlevel_6827CD77_4B62_CA39_41A3_82CF3F0EB0DB.url = media/panorama_472B884F_4B22_C915_41C1_4BBC39FC6788_HS_hr2wij7q_it.png
+imlevel_6834D24C_4B62_DE6F_41C6_1FF762C2B12D.url = media/panorama_472B889E_4B22_C937_41D2_1329F9DA1E78_HS_fyivga0q_it.png
+imlevel_683671FA_4B62_DA2B_41C4_36D1439EDF78.url = media/panorama_472B889E_4B22_C937_41D2_1329F9DA1E78_HS_hljjuybi_it.png
+imlevel_683DA0E1_4B62_DA59_41C8_865B39BA550D.url = media/panorama_472BB0B9_4B22_F97D_41BA_AA59E391BBF8_HS_15jrb1xa_it.png
+imlevel_683C90A8_4B62_DAD6_41CE_E5DC3EC01D35.url = media/panorama_472BB0B9_4B22_F97D_41BA_AA59E391BBF8_HS_46cjnjc2_it.png
+imlevel_683E1059_4B62_DA76_41B5_0D19D4665519.url = media/panorama_472BB0B9_4B22_F97D_41BA_AA59E391BBF8_HS_m8cyaryv_it.png
+imlevel_6820EF86_4B62_C6DB_4179_82C0948938F6.url = media/panorama_472BB4AD_4B22_D915_41BC_B6C4892790AD_HS_euzs5z2n_it.png
+imlevel_68251E5C_4B62_C66F_41B7_F1DE0E23E093.url = media/panorama_472BB4AD_4B22_D915_41BC_B6C4892790AD_HS_f93qn9yv_it.png
+imlevel_68217FF2_4B62_C63B_41CF_925D0E2B5077.url = media/panorama_472BB4AD_4B22_D915_41BC_B6C4892790AD_HS_niq6jyw2_it.png
+imlevel_683B512D_4B62_DA29_41CB_A16782C52267.url = media/panorama_472BECA4_4B22_C90B_419E_1CE6577A68B4_HS_33gdg3a6_it.png
+imlevel_6839D17D_4B62_DA29_41AF_F9AE9798EC91.url = media/panorama_472BECA4_4B22_C90B_419E_1CE6577A68B4_HS_aa0s3ubs_it.png
+imlevel_683901BC_4B62_DA2F_416A_8B6172C0DBE6.url = media/panorama_472BECA4_4B22_C90B_419E_1CE6577A68B4_HS_q7tdig0d_it.png
+
+### Title
+panorama_466DC2F5_4B23_BEF5_41D1_3E8F3FD1616C.label = IMG_20260511_152413_00_009
+panorama_4729EFCE_4B23_C717_41CE_1D28DA0D726C.label = IMG_20260511_152537_00_010
+panorama_40D4CB64_4B23_CF0B_41D0_2678E8BBC41C.label = IMG_20260511_152736_00_011
+panorama_472817E2_4B23_C70F_41C9_3A6A20F7BA2B.label = IMG_20260511_152845_00_012
+panorama_40D4438B_4B23_DF1D_41BC_DA207019615F.label = IMG_20260511_153002_00_013
+panorama_40D44F65_4B23_C70A_41BF_3B0C1F684455.label = IMG_20260511_153531_00_015
+panorama_40D48BA2_4B22_4F0F_41D1_40C893E5E709.label = IMG_20260511_153629_00_016
+panorama_472B23CA_4B22_7F1F_41C7_5B7251561D39.label = IMG_20260511_153834_00_018
+panorama_40D4A026_4B22_5917_41B0_CB0E30370F32.label = IMG_20260511_153930_00_019
+panorama_472B5C75_4B22_49F5_41AD_4231A6696C51.label = IMG_20260511_154015_00_020
+panorama_472B884F_4B22_C915_41C1_4BBC39FC6788.label = IMG_20260511_154143_00_021
+panorama_472BB4AD_4B22_D915_41BC_B6C4892790AD.label = IMG_20260511_154223_00_022
+panorama_472BB0B9_4B22_F97D_41BA_AA59E391BBF8.label = IMG_20260511_154318_00_023
+panorama_472BECA4_4B22_C90B_419E_1CE6577A68B4.label = IMG_20260511_154356_00_024
+panorama_472B889E_4B22_C937_41D2_1329F9DA1E78.label = IMG_20260511_154806_00_025
+panorama_472B4486_4B22_B917_41B7_EF110C050650.label = IMG_20260511_154909_00_026
+panorama_472BB18D_4B22_5B15_41BE_3501B23BA495.label = IMG_20260511_155000_00_027
+
+## Skin
+
+### Button
+Button_1B9A4D00_16C4_0505_4193_E0EA69B0CBB0.label = FLOORPLAN
+Button_1B9A4D00_16C4_0505_4193_E0EA69B0CBB0_mobile.label = FLOORPLAN
+Button_1B9A5D00_16C4_0505_41B0_D18F25F377C4.label = FOTO
+Button_1B9A5D00_16C4_0505_41B0_D18F25F377C4_mobile.label = FOTO
+Button_1B998D00_16C4_0505_41AD_67CAA4AAEFE0.label = INFO
+Button_1B998D00_16C4_0505_41AD_67CAA4AAEFE0_mobile.label = INFO
+Button_23F057B8_0C0A_629D_41A2_CD6BDCDB0145.label = Leggi di più
+Button_23F057B8_0C0A_629D_41A2_CD6BDCDB0145_mobile.label = Leggi di più
+Button_1B9A6D00_16C4_0505_4197_F2108627CC98_mobile.label = POSIZIONE
+Button_1B9A6D00_16C4_0505_4197_F2108627CC98.label = POSIZIONE
+Button_673EB55B_4FD0_DF95_4190_72B7E39B4A30.label = TORNA AL TOUR
+Button_666AE2E5_4FD0_DAB6_41BE_2B7CE6CC6026_mobile.label = TORNA AL TOUR
+Button_EFF87D03_FF00_3F0A_41EA_04C783D2B682.label = TORNA AL TOUR
+Button_1B999D00_16C4_0505_41AB_D0C2E7857448_mobile.label = TUTTI I PANORAMI
+Button_1B999D00_16C4_0505_41AB_D0C2E7857448.label = TUTTI I PANORAMI
+Button_6CFEC0F1_4FF0_569E_417B_85674888F094_mobile.label = VIDEO 360
+Button_6AF12088_4FD0_7689_4195_F96D2DF0C39C.label = VIDEO 360
+Button_221B5648_0C06_E5FD_4198_40C786948FF0.label = lorem ipsum
+Button_221B5648_0C06_E5FD_4198_40C786948FF0_mobile.label = lorem ipsum
+
+### Image
+Image_1B99DD00_16C4_0505_41B3_51F09727447A.url = skin/Image_1B99DD00_16C4_0505_41B3_51F09727447A_it.png
+Image_1B99DD00_16C4_0505_41B3_51F09727447A_mobile.url = skin/Image_1B99DD00_16C4_0505_41B3_51F09727447A_mobile_it.png
+Image_673346C7_689A_67D9_41C4_F949F9CCA002.url = skin/Image_673346C7_689A_67D9_41C4_F949F9CCA002_it.png
+Image_799B8B9C_68B6_2E6E_41C3_287EE429D9D5.url = skin/Image_799B8B9C_68B6_2E6E_41C3_287EE429D9D5_it.jpg
+Image_EC27B0FD_F953_0020_41B4_0D36FD1EF28E.url = skin/Image_EC27B0FD_F953_0020_41B4_0D36FD1EF28E_it.jpg
+
+### Label
+Label_0DD14F09_1744_0507_41AA_D8475423214A_mobile.text = Monastero delle Benedettine
+Label_0DD14F09_1744_0507_41AA_D8475423214A.text = Monastero delle benedettine
+Label_0DD1AF09_1744_0507_41B4_9F5A60B503B2.text = S. Francesco di Paola Badia Nuova
+
+### Multiline Text
+HTMLText_23F067B8_0C0A_629D_41A9_1A1C797BB055.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.76vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:7.76vmin;font-family:Bebas Neue Bold;">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.5248618784530406vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.52vmin;font-family:Bebas Neue Bold;">Monastero delle Benedettine</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.39vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.390000000000001vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:3.39vmin;font-family:Bebas Neue Bold;">comune di Alcamo.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.42vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.5299999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Nel 1567 suor Margherita De Montesa, assieme a quattro consorelle, si trasferì qui dal monastero del Santissimo Salvatore e diventò la prima badessa. A seguito delle leggi del 1866, il monastero dovette lasciare l'ala occidentale prima a una scuola tecnica, poi ad una scuola di avviamento professionale e quindi ad una scuola elementare. Oggi questi locali sono utilizzati da alcune associazioni.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Le suore, fedeli al carisma "ora et labora", vivono il loro impegno nella preghiera e nel lavoro: durante il giorno si dedicano ai lavori nell'orto e nelle "officine del monastero", tra cui:</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.18vmin;">  •  </SPAN><SPAN STYLE="font-size:1.53vmin;">taglio e cucito</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.18vmin;">  •  </SPAN><SPAN STYLE="font-size:1.53vmin;">lavori a maglia</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.18vmin;">  •  </SPAN><SPAN STYLE="font-size:1.53vmin;">ricamo</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.18vmin;">  •  </SPAN><SPAN STYLE="font-size:1.53vmin;">restauro di oggetti sacri</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.18vmin;">  •  </SPAN><SPAN STYLE="font-size:1.53vmin;">preparazione dei rinomati dolci in occasione delle feste</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.18vmin;">  •  </SPAN><SPAN STYLE="font-size:1.53vmin;">realizzazione di piccole ghirlande con petali in amido smaltati</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.18vmin;">  •  </SPAN><SPAN STYLE="font-size:1.53vmin;">produzione del vino dai propri vigneti.</SPAN></SPAN></DIV></div>
+HTMLText_221B6648_0C06_E5FD_41A0_77851DC2C548.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.76vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:7.76vmin;font-family:Bebas Neue Bold;">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.67vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.67vmin;font-family:Bebas Neue Bold;">Posizione</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.86vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:1.42vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.42vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.42vmin;">La chiesa si trova in Via Commendatore Dott. Navarra, 13, 91011 Alcamo TP</SPAN></SPAN></DIV></div>
+HTMLText_2F8A4686_0D4F_6B71_4183_10C1696E2923_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.260000000000002vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.26vh;font-family:Bebas Neue Bold;">FLOORPLAN:</SPAN></SPAN></DIV></div>
+HTMLText_3918BF37_0C06_E393_41A1_17CF0ADBAB12.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.139999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.14vh;font-family:Bebas Neue Bold;">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.89344909234412vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.89vh;font-family:Bebas Neue Bold;">TUTTI I PANORAMI:</SPAN></SPAN></DIV></div>
+HTMLText_2F8A4686_0D4F_6B71_4183_10C1696E2923.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.139999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.14vh;font-family:Bebas Neue Bold;">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.139999999999999vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.14vh;font-family:Bebas Neue Bold;">FLOORPLAN:</SPAN></SPAN></DIV></div>
+HTMLText_221B6648_0C06_E5FD_41A0_77851DC2C548_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:10.05vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.05vmin;font-family:Bebas Neue Bold;">POSIZIONE</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.61vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.055555555555555vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.06vmin;">La chiesa si trova in Via Commendatore Dott. Navarra, 13, 91011 Alcamo TP</SPAN></SPAN></DIV></div>
+HTMLText_23F067B8_0C0A_629D_41A9_1A1C797BB055_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.500000000000001vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:7.5vmin;font-family:Bebas Neue Bold;">Monastero delle benedettine</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.230000000000007vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:6.23vmin;font-family:Bebas Neue Bold;">Comune di Alcamo</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.5vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.5000000000000004vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.5vmin;">Nel 1567 suor Margherita De Montesa, assieme a quattro consorelle, si trasferì qui dal monastero del Santissimo Salvatore e diventò la prima badessa. A seguito delle leggi del 1866, il monastero dovette lasciare l'ala occidentale prima a una scuola tecnica, poi ad una scuola di avviamento professionale e quindi ad una scuola elementare. Oggi questi locali sono utilizzati da alcune associazioni.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.5vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.5000000000000004vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.5vmin;">Le suore, fedeli al carisma "ora et labora", vivono il loro impegno nella preghiera e nel lavoro: durante il giorno si dedicano ai lavori nell'orto e nelle "officine del monastero", tra cui:</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.178272980501393vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.18vmin;">  •  </SPAN><SPAN STYLE="font-size:2.5vmin;">taglio e cucito</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.178272980501393vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.18vmin;">  •  </SPAN><SPAN STYLE="font-size:2.5vmin;">lavori a maglia</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.178272980501393vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.18vmin;">  •  </SPAN><SPAN STYLE="font-size:2.5vmin;">ricamo</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.178272980501393vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.18vmin;">  •  </SPAN><SPAN STYLE="font-size:2.5vmin;">restauro di oggetti sacri</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.178272980501393vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.18vmin;">  •  </SPAN><SPAN STYLE="font-size:2.5vmin;">preparazione dei rinomati dolci in occasione delle feste</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.178272980501393vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.18vmin;">  •  </SPAN><SPAN STYLE="font-size:2.5vmin;">realizzazione di piccole ghirlande con petali in amido smaltati</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.178272980501393vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.18vmin;">  •  </SPAN><SPAN STYLE="font-size:2.5vmin;">produzione del vino dai propri vigneti.</SPAN></SPAN></DIV></div>
+HTMLText_3918BF37_0C06_E393_41A1_17CF0ADBAB12_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.98vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:7.98vmin;font-family:Bebas Neue Bold;">TUTTI I PANORAMI:</SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Monastero delle Benedettine
